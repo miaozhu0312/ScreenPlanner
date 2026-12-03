@@ -34,7 +34,7 @@ The desktop contents and clipboard history are redacted in these screenshots; pl
 
 ## 隐私与本地数据
 
-应用不连接网络。设置、待办、阅读记录、日报和剪贴板历史保存在 `%LOCALAPPDATA%\\ScreenPlanner`。启用剪贴板组件时，运行中的应用会自动记录文本剪贴板变化；记录仅保存在本机。
+应用不连接网络。设置、待办、阅读记录、日报和剪贴板历史保存在 `%LOCALAPPDATA%\ScreenPlanner`。启用剪贴板组件时，运行中的应用会自动记录文本剪贴板变化；记录仅保存在本机。
 
 ## 从源码构建
 
